@@ -1,0 +1,17 @@
+# .gitignore for Python projects
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+*.swp
+*.bak
+*.tmp
+*.log
+*.egg-info/
+.env
+.venv/
+venv/
+ENV/
+*.sqlite3
+mobilenet_lite_torchscript.pt
+mobilenet_lite.onnx
